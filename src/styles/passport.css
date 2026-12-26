@@ -1,0 +1,47 @@
+/* OFFBEAT 0.7.0 — local Sonic Passport and original audio export */
+.sonic-passport-dialog{width:min(1060px,calc(100% - 24px));max-width:none;max-height:92dvh;padding:0;background:#11111b;color:#eeeaf6;border:1px solid #625382;border-radius:12px;overflow:auto;box-shadow:0 24px 100px #000b;font-family:inherit}
+.sonic-passport-dialog::backdrop{background:#070710d9;backdrop-filter:blur(3px)}
+.passport-header{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:20px 24px;border-bottom:1px solid #3c344c;background:#181622}
+.passport-header>div>span,.passport-kicker{font:11px/1.4 monospace;color:#b89dff;letter-spacing:1px}
+.passport-header h1{font-size:clamp(25px,4vw,36px);margin:5px 0 0;line-height:1.1}
+.passport-header h1 span{color:#c6ff48}
+.passport-body{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);align-items:start;gap:20px;padding:20px 24px}
+.passport-share,.passport-details{display:grid;gap:12px;min-width:0}
+.passport-share canvas{display:block;width:100%;height:auto;border-radius:6px;background:#191522;border:1px solid #514563}
+.passport-share-actions{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px}
+.passport-primary,.passport-secondary{min-height:42px;padding:10px 12px;border:1px solid #665a7a;background:#1d1928;color:#eeeaf6;font:700 12px/1.4 monospace;letter-spacing:.5px;cursor:pointer;white-space:normal;overflow-wrap:anywhere}
+.passport-primary{background:#c6ff48;border-color:#c6ff48;color:#171e0c}
+.passport-primary:hover:not(:disabled){background:#dcff8a}
+.passport-secondary:hover:not(:disabled){border-color:#c6ff48;color:#c6ff48}
+.passport-primary:disabled,.passport-secondary:disabled{opacity:.5;cursor:not-allowed}
+.passport-primary:focus-visible,.passport-secondary:focus-visible,.offbeat-wav select:focus-visible{outline:2px solid #a88bff;outline-offset:3px}
+.passport-panel,.offbeat-wav{display:grid;gap:10px;min-width:0;padding:16px;background:#1a1725;border:1px solid #3e354e;border-radius:8px;color:#eeeaf6}
+.passport-section-heading{display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:6px}
+.passport-section-heading h3{margin:0;font-size:17px;font-weight:650}
+.passport-section-heading>span{font:10px/1.4 monospace;color:#b89dff}
+.passport-identity h2{margin:0;font-size:28px;line-height:1.2;overflow-wrap:anywhere}
+.passport-private-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.passport-private-stats>div{display:grid;gap:5px;padding:8px;background:#13111d;border:1px solid #3a3049;border-radius:4px;min-width:0}
+.passport-private-stats span{font:10px/1.3 monospace;color:#bbb3cd;overflow-wrap:anywhere}
+.passport-private-stats strong{font:700 15px/1.3 monospace;overflow-wrap:anywhere;color:#edf1d9}
+.passport-dna-values{display:flex;flex-wrap:wrap;gap:8px;font:11px/1.5 monospace;color:#c8bedb}
+.passport-dna-values strong{color:#c6ff48}
+.passport-achievements{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.passport-achievements li{display:grid;grid-template-columns:18px minmax(0,1fr) auto;gap:6px;align-items:center;font-size:12px;color:#bbb2c7;line-height:1.5}
+.passport-achievements li.achieved{color:#e7f5d2}
+.passport-achievements li.achieved>span:first-child{color:#c6ff48}
+.passport-achievements small{font:10px/1.3 monospace;color:inherit}
+.passport-share p,.passport-panel p,.offbeat-wav p,.passport-local-note,.passport-loading p{margin:0;font-size:12px;line-height:1.6;color:#c9c2d4}
+.passport-loading{padding:24px;display:grid;gap:12px}
+.offbeat-wav label{color:#bdb2d1;font:11px/1.3 monospace}
+.offbeat-wav select{display:block;max-width:100%;width:100%;min-height:40px;padding:7px 8px;border:1px solid #554968;background:#100f18;color:#f3eef8;font-family:inherit;font-size:13px;line-height:1.4;color-scheme:dark}
+.offbeat-wav .wav-ready{display:grid;gap:7px;background:#192315;border:1px solid #516e36;border-radius:5px;padding:10px}
+.wav-ready strong{color:#c6ff48}
+.sonic-passport-dialog .passport-error,.offbeat-wav .passport-error{color:#ffd5a6;background:#322218;padding:8px;border-left:3px solid #ffbd59}
+.fc-library .offbeat-wav{margin-top:12px}
+@media(max-width:740px){
+ .passport-body{grid-template-columns:1fr;padding:14px;gap:14px}
+ .passport-header{padding:14px}
+ .passport-share{max-width:480px;margin:0 auto;width:100%}
+}
+@media(max-width:360px){.passport-private-stats{grid-template-columns:repeat(2,minmax(0,1fr))}}

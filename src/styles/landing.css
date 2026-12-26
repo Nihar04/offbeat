@@ -1,0 +1,245 @@
+
+.landing {
+  max-width: 1600px;
+  min-height: 100vh;
+  margin: auto;
+  padding: 0 6%;
+  background-image:
+    linear-gradient(#ffffff04 1px, transparent 1px),
+    linear-gradient(90deg, #ffffff04 1px, transparent 1px);
+  background-size: 60px 60px;
+}
+
+.landing-header {
+  min-height: 90px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 24px;
+  font-weight: 900;
+  letter-spacing: -1.5px;
+}
+
+.brand svg,
+.brand span {
+  color: var(--color-accent);
+}
+
+.season-label,
+.eyebrow,
+.hero-meta,
+.landing-footer {
+  font-family: monospace;
+  font-size: 11px;
+  letter-spacing: 1.5px;
+}
+
+.season-label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--color-muted);
+}
+
+.live-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--color-accent);
+  box-shadow: 0 0 12px var(--color-accent);
+}
+
+.hero {
+  min-height: 620px;
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  align-items: center;
+  gap: 30px;
+  padding: 60px 0;
+}
+
+.eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--color-accent);
+}
+
+.hero h1 {
+  margin: 24px 0;
+  font-size: clamp(70px, 10vw, 150px);
+  font-weight: 900;
+  line-height: 0.83;
+  letter-spacing: -0.075em;
+}
+
+.hero h1 span {
+  color: var(--color-accent);
+}
+
+.hero-description {
+  max-width: 470px;
+  color: #b5b5c2;
+  font-size: 18px;
+  line-height: 1.7;
+}
+
+.hero-tagline {
+  font-size: 14px;
+  color: var(--color-muted);
+}
+
+.primary-button {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  min-height: 60px;
+  padding: 18px 25px;
+  margin-top: 30px;
+  border: none;
+  background: var(--color-accent);
+  color: #09090e;
+  font-weight: 900;
+  letter-spacing: 1px;
+  transition:
+    transform 180ms ease,
+    box-shadow 180ms ease;
+}
+
+.primary-button:hover:not(:disabled) {
+  transform: translateY(-3px);
+  box-shadow: 0 0 35px #c6ff4835;
+}
+
+.hero-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-top: 30px;
+  color: var(--color-muted);
+  font-size: 10px;
+}
+
+.hero-meta span {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.entry-form {
+  display: flex;
+  flex-direction: column;
+  max-width: 390px;
+  gap: 12px;
+  margin-top: 30px;
+}
+
+.entry-form label {
+  color: var(--color-accent);
+  font-family: monospace;
+  font-size: 11px;
+  letter-spacing: 2px;
+}
+
+.entry-form input {
+  width: 100%;
+  padding: 16px;
+  color: white;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+}
+
+.entry-form .primary-button {
+  margin-top: 0;
+}
+
+.feature-strip {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  border-top: 1px solid var(--color-border);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.feature-strip > div {
+  padding: 30px 20px;
+  border-right: 1px solid var(--color-border);
+}
+
+.feature-strip > div:last-child {
+  border-right: none;
+}
+
+.feature-strip span {
+  color: var(--color-purple);
+  font-family: monospace;
+  font-size: 11px;
+  letter-spacing: 2px;
+}
+
+.feature-strip h2 {
+  font-size: 20px;
+  margin-bottom: 8px;
+}
+
+.feature-strip p {
+  color: var(--color-muted);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.landing-footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 30px 0;
+  color: var(--color-muted);
+  font-size: 10px;
+}
+
+@media (max-width: 800px) {
+  .hero {
+    grid-template-columns: 1fr;
+    min-height: auto;
+  }
+
+  .hero h1 {
+    font-size: clamp(70px, 17vw, 120px);
+  }
+
+  .frequency-orb {
+    margin: auto;
+  }
+
+  .feature-strip {
+    grid-template-columns: 1fr;
+  }
+
+  .feature-strip > div {
+    border-right: none;
+    border-bottom: 1px solid var(--color-border);
+  }
+
+  .landing-header,
+  .landing-footer {
+    flex-wrap: wrap;
+  }
+
+  .season-label {
+    font-size: 9px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .primary-button {
+    transition: none;
+  }
+}

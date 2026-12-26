@@ -1,0 +1,204 @@
+.club-soundcheck {
+  box-sizing: border-box;
+  width: min(640px, calc(100% - 24px));
+  max-width: none;
+  max-height: calc(100dvh - 24px);
+  overflow: auto;
+  overscroll-behavior: contain;
+  margin: auto;
+  padding: 0;
+  color: #f4eef7;
+  background: #121019;
+  border: 1px solid #865578;
+  border-radius: 12px;
+  font-family: inherit;
+}
+.club-soundcheck::backdrop { background: #050509a6; }
+.club-booth-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 22px;
+  border-bottom: 1px solid #3b2a40;
+}
+.club-booth-header div > span, .club-field > span, .club-mix-meta span {
+  font: 10px/1.5 monospace;
+  letter-spacing: 1px;
+  color: #bd9dbb;
+}
+.club-booth-header h1 { font-size: clamp(24px, 5vw, 36px); margin: 4px 0 0; line-height: 1.1; }
+.club-booth-header h1 span { color: #ff4f9a; }
+.club-booth-body { display: grid; gap: 16px; padding: 22px; }
+.club-booth-body p { margin: 0; font-size: 13px; line-height: 1.6; color: #c8b6ca; overflow-wrap: anywhere; }
+.club-field { display: grid; gap: 7px; min-width: 0; }
+.club-soundcheck select, .club-soundcheck button {
+  border: 1px solid #665168;
+  border-radius: 5px;
+  background: #1e1727;
+  color: #f4eef7;
+  padding: 11px 12px;
+  min-height: 42px;
+  font: inherit;
+}
+.club-soundcheck select { width: 100%; min-width: 0; }
+.club-soundcheck button { cursor: pointer; font: 12px monospace; }
+.club-soundcheck button:focus-visible, .club-soundcheck select:focus-visible { outline: 2px solid #c6ff48; outline-offset: 3px; }
+.club-soundcheck button:hover:not(:disabled) { border-color: #ff4f9a; }
+.club-soundcheck button:disabled { opacity: .42; cursor: not-allowed; }
+.club-soundcheck button[aria-pressed="true"] { border-color: #ffbd59; color: #ffbd59; }
+.club-mix-meta { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 8px; }
+.club-mix-meta div { min-width: 0; display: grid; gap: 4px; padding: 11px 9px; border: 1px solid #3b2a40; border-radius: 6px; background: #191421; }
+.club-mix-meta strong { font: bold 22px monospace; color: #ff9dc4; }
+.club-mix-meta span { overflow-wrap: anywhere; }
+.club-playhead { display: grid; grid-template-columns: repeat(16,minmax(0,1fr)); gap: 4px; }
+.club-playhead span { height: 18px; background: #36283e; border-radius: 2px; }
+.club-playhead span:nth-child(4n+1) { background: #69446e; }
+.club-playhead span.active { background: #ff4f9a; }
+.club-booth-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.club-booth-actions .club-play { background: #ff4f9a; color: #120b12; border-color: #ff4f9a; font-weight: bold; flex: 1 1 165px; }
+.club-status { min-height: 1.5em; }
+.club-booth-body .club-error { color: #ffacba; }
+.club-booth-body .club-note { padding-top: 10px; border-top: 1px solid #3b2a40; }
+@media(max-width:480px) {
+  .club-booth-header, .club-booth-body { padding: 15px; }
+  .club-mix-meta { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .club-booth-header { flex-wrap: wrap; }
+}
+
+/* Alpha 0.6.0 / Phase B live DJ mixer */
+.club-live-deck { width:min(1000px,calc(100% - 24px)); }
+.club-live-deck .club-booth-body { gap:15px; }
+.club-clock { display:grid;grid-template-columns:100px 100px minmax(150px,1fr) minmax(120px,1fr);gap:12px;align-items:center;background:#191421;border:1px solid #3b2a40;padding:13px;border-radius:8px; }
+.club-clock-time { display:grid;gap:4px;min-width:0; }
+.club-clock-time strong { font: bold 27px/1 monospace;color:#ff9dc4; }
+.club-clock-time span,.club-deck-current > span { font:10px/1.3 monospace;letter-spacing:.6px;color:#aa94b0; }
+.club-slider { display:grid;gap:9px;min-width:0; }
+.club-slider > span { display:flex;align-items:center;justify-content:space-between;gap:8px;color:#d4c4d9;font-size:12px; }
+.club-slider b { font:12px monospace;color:#f4eef7;text-align:right; }
+.club-slider input { display:block;width:100%;min-width:0;margin:0;accent-color:var(--deck-accent,#ff4f9a);cursor:pointer;min-height:24px; }
+.club-slider input:focus-visible { outline:2px solid #c6ff48;outline-offset:3px; }
+.club-decks { display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px; }
+.club-deck { --deck-accent:#ff4f9a;min-width:0;display:grid;gap:11px;align-content:start;background:#191421;border:1px solid #4a3045;border-top:3px solid var(--deck-accent);padding:15px;border-radius:8px; }
+.club-deck-b { --deck-accent:#48d8ff;border-color:#2d414e;border-top-color:var(--deck-accent); }
+.club-deck-title,.club-mixer-title { display:flex;align-items:center;justify-content:space-between;gap:8px; }
+.club-deck-title h2,.club-mixer h2 { font: bold 15px/1.3 monospace;letter-spacing:1px;margin:0;color:var(--deck-accent,#e4d3e5); }
+.club-deck-title > span { font:11px monospace;color:var(--deck-accent); }
+.club-deck-current { display:grid;gap:5px;padding:10px 12px;background:#0e0d15;border-radius:5px;min-height:65px;overflow-wrap:anywhere; }
+.club-deck-current strong { font-size:17px;color:#f4eef7; }
+.club-deck-current small { font-size:11px;color:var(--deck-accent); }
+.club-deck-meta { display:flex;flex-wrap:wrap;gap:7px 10px;min-height:32px;font:11px/1.5 monospace;color:#c7b5c8; }
+.club-deck-buttons { display:grid;grid-template-columns:1fr 1fr;gap:7px; }
+.club-deck .club-cut { min-height:35px; }
+.club-deck button:hover:not(:disabled) { border-color:var(--deck-accent); }
+.club-mixer { display:grid;gap:13px;background:#191421;border:1px solid #3b2a40;padding:15px;border-radius:8px; }
+.club-mixer-title button { min-height:32px;padding:6px 10px; }
+.club-crossfader { accent-color:#c6ff48!important; }
+.club-fader-stops { display:grid;grid-template-columns:1fr 1fr 1fr;gap:7px; }
+.club-fader-stops button { min-height:32px;padding:5px 8px; }
+.club-fader-stops button:first-child { color:#ff9dc4; }
+.club-fader-stops button:last-child { color:#48d8ff; }
+@media(max-width:760px){.club-clock{grid-template-columns:1fr 1fr;}.club-live-deck .club-booth-header,.club-live-deck .club-booth-body{padding:15px;}}
+@media(max-width:560px){.club-decks{grid-template-columns:1fr;}.club-deck,.club-mixer{padding:12px;}}
+
+/* Alpha 0.6.0 / Phase C: live audience view */
+.club-audience {
+  display:grid;gap:10px;min-width:0;padding:13px;
+  background:#191421;border:1px solid #4a3045;border-radius:8px;color:#f4eef7;
+}
+.club-audience-heading { display:flex;align-items:flex-start;justify-content:space-between;gap:12px; }
+.club-audience-heading div { min-width:0; }
+.club-audience-heading div > span { font:10px/1.3 monospace;letter-spacing:1px;color:#ff9dc4; }
+.club-audience-heading h2 { margin:4px 0 0;font-size:18px;line-height:1.2;overflow-wrap:anywhere;color:#f4eef7; }
+.club-audience-heading > strong { color:#c6ff48;white-space:nowrap;font: bold 19px monospace; }
+.club-audience-heading small { font-size:10px;color:#b7a7bd;font-weight:normal; }
+.club-audience-floor {
+  position:relative;min-height:94px;height:112px;overflow:hidden;
+  border:1px solid #53426b;border-radius:6px;
+  background:repeating-linear-gradient(0deg,transparent 0 24px,#382b4c 24px 25px),
+    repeating-linear-gradient(90deg,transparent 0 35px,#382b4c 35px 36px),#171329;
+}
+.club-audience-person { position:absolute;width:11px;height:12px;transform:translate(-50%,-50%);border:1px solid currentColor;background:#272335;border-radius:4px;opacity:.72; }
+.club-audience-person i { position:absolute;width:7px;height:7px;border-radius:50%;left:50%;top:-4px;transform:translateX(-50%); }
+.club-audience-person.groove,.club-audience-person.dance,.club-audience-person.cheer { opacity:1;background:currentColor; }
+.club-audience-person.dance { box-shadow:0 0 7px currentColor; }
+.club-audience-person.cheer { box-shadow:0 0 11px currentColor; }
+.club-audience-person.cheer::before,.club-audience-person.cheer::after { content:"";position:absolute;top:-7px;width:2px;height:10px;border-radius:1px;background:currentColor; }
+.club-audience-person.cheer::before { left:-4px;transform:rotate(-35deg); }
+.club-audience-person.cheer::after { right:-4px;transform:rotate(35deg); }
+.club-audience-stats { display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:start; }
+.club-audience-stats label,.club-audience-stats > div { display:grid;grid-template-columns:1fr auto;align-items:center;gap:4px 8px;min-width:0; }
+.club-audience-stats span { color:#c7b5c8;font:11px/1.4 monospace; }
+.club-audience-stats b { color:#c6ff48;font:bold 12px monospace; }
+.club-audience-stats meter { grid-column:1/-1;width:100%;height:12px;accent-color:#c6ff48; }
+.club-audience-stats meter::-webkit-meter-optimum-value{background:#c6ff48}
+.club-audience-stats meter::-moz-meter-bar{background:#c6ff48}
+.club-audience-compact { padding:16px; }
+.club-audience-compact .club-audience-stats { grid-template-columns:1fr;gap:9px; }
+.club-audience-compact .club-audience-heading h2 { font-size:16px; }
+@media(max-width:560px){.club-audience-floor{height:100px;}.club-audience-stats{grid-template-columns:1fr;}.club-audience-heading h2{font-size:16px;}}
+@media(min-width:761px){
+  .club-live-deck .club-audience:not(.club-audience-compact){
+    position:sticky;top:0;z-index:4;grid-template-columns:minmax(190px,.9fr) minmax(0,1.1fr);
+    align-items:center;gap:6px 14px;padding:10px 13px;
+  }
+  .club-live-deck .club-audience-heading{grid-column:1;grid-row:1;}
+  .club-live-deck .club-audience-floor{grid-column:2;grid-row:1/3;height:82px;min-height:82px;}
+  .club-live-deck .club-audience-stats{grid-column:1;grid-row:2;}
+  .club-live-deck .club-audience > p{grid-column:1/-1;font-size:11px;}
+}
+
+/* Alpha 0.6.0 / Phase D — rated set challenge */
+.club-rating{display:grid;gap:10px;min-width:0;padding:13px;background:#161b1b;border:1px solid #3b5545;border-radius:8px;color:#e8f2ed}
+.club-rating-heading{display:flex;align-items:flex-start;gap:12px;justify-content:space-between}
+.club-rating-heading>div{min-width:0}
+.club-rating-heading span,.club-rating-result span{font:10px/1.3 monospace;letter-spacing:.6px;color:#9ecaa7}
+.club-rating-heading h2{font-size:18px;line-height:1.2;margin:4px 0 0;overflow-wrap:anywhere}
+.club-rating-heading>strong{font:bold 19px monospace;color:#c6ff48;white-space:nowrap}
+.club-rating-heading small{font:10px monospace;color:#c5d6c8}
+.club-rating-result{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.club-rating-result>div{display:grid;gap:4px;padding:10px;border-radius:5px;background:#111614}
+.club-rating-result strong{font:bold 20px monospace;color:#c6ff48}
+.club-rating progress{width:100%;height:9px;accent-color:#c6ff48}
+.club-score-breakdown{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}
+.club-score-breakdown>div{display:grid;gap:4px;background:#1e2921;border:1px solid #374438;border-radius:5px;padding:8px;min-width:0}
+.club-score-breakdown span,.club-rating-history{font:11px/1.4 monospace;color:#b7c8ba;overflow-wrap:anywhere}
+.club-score-breakdown b{font:bold 18px monospace;color:#e5f5ce}
+.club-rating-history{display:flex;flex-wrap:wrap;justify-content:space-between;gap:5px}
+.club-rating-rewards{display:flex;flex-wrap:wrap;gap:9px;color:#c6ff48;font:14px monospace}
+.club-rating-compact .club-rating-heading h2{font-size:15px}
+.club-rating-compact .club-rating-heading>strong{font-size:16px}
+.club-rating-compact .club-rating-heading small{display:block}
+.club-rating-compact .club-rating-history{display:grid}
+@media(max-width:520px){.club-rating-heading h2{font-size:16px}.club-score-breakdown b{font-size:15px}.club-score-breakdown>div{padding:6px}}
+
+/* Alpha 0.6.0 / Mission 005: Own the Night */
+.night-mission { display:grid;gap:11px;min-width:0;border-color:#76553b;color:#f4eef7; }
+.night-mission-embedded { background:#1b1720;border:1px solid #594333;border-radius:8px;padding:15px; }
+.night-mission-heading { display:flex;align-items:flex-start;justify-content:space-between;gap:8px; }
+.night-mission-heading > div { min-width:0; }
+.night-mission-heading small { color:#ffbd59;font:10px/1.4 monospace;letter-spacing:1px; }
+.night-mission-heading h2 { margin:5px 0 0;font-size:19px;line-height:1.2;color:#f4eef7;overflow-wrap:anywhere; }
+.night-mission-badge { font:bold 10px/1.25 monospace;letter-spacing:.5px;color:#ffbd59;padding:5px 6px;border:1px solid #76553b;border-radius:4px; }
+.night-mission-badge.complete { border-color:#446739;color:#c6ff48;background:#202c19; }
+.night-mission-objectives { display:grid;gap:6px; }
+.night-objective { display:grid;grid-template-columns:15px minmax(0,1fr);align-items:start;gap:6px;font-size:12px;line-height:1.5;color:#c4b6c8; }
+.night-objective > span:first-child { font:bold 14px monospace;color:#846c83; }
+.night-objective.done > span:first-child { color:#c6ff48; }
+.night-objective.done { color:#e4eed6; }
+.night-mission > p { color:#c9b8c8;font-size:12px;line-height:1.6;margin:0; }
+.night-best { display:flex;align-items:center;justify-content:space-between;gap:5px;color:#c8b3c9;font:11px monospace;flex-wrap:wrap; }
+.night-best strong { color:#ffbd59; }
+.night-mission-reward { display:flex;align-items:center;flex-wrap:wrap;gap:5px 9px;padding-top:10px;border-top:1px solid #594333;color:#ffbd59;font:11px monospace; }
+.night-mission-reward strong { width:100%;font-size:10px;letter-spacing:.5px; }
+.night-mission-reward.claimed { color:#c6ff48;border-color:#42653c; }
+.club-check-in { width:min(580px,calc(100% - 24px)); }
+.club-host-message { display:grid;gap:7px;padding:12px;border-radius:6px;background:#211923;border-left:3px solid #ffbd59; }
+.club-host-message > span { color:#ffbd59;font:10px monospace;letter-spacing:1px; }
+.club-host-message p { color:#ead8e5; }
+.club-check-in .night-primary { background:#ffbd59;color:#1a1210;border-color:#ffbd59;font-weight:bold;width:100%; }
+.night-completion { display:grid;gap:4px;padding:12px;border-radius:6px;border:1px solid #657b3f;background:#1c2919;color:#c6ff48; }
+.night-completion strong { font:bold 15px monospace; }
+.night-completion span { font-size:12px;color:#d5e6c0; }
+.club-booth-body .night-rating-hint { border-left:2px solid #ffbd59;padding-left:9px;color:#edd0a7; }
+.night-player-title { display:inline-block;margin-bottom:7px;color:#ffbd59;font:bold 10px monospace;letter-spacing:.6px; }

@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OFFBEAT Audio Lab</title>
+<style>
+  body {
+    background: #09090e;
+    color: white;
+    font: 16px system-ui;
+    margin: 24px
+  }
+
+  button,
+  input {
+    accent-color: #c6ff48
+  }
+
+  button {
+    background: #20212b;
+    color: white;
+    border: 1px solid #555;
+    padding: 10px;
+    margin: 4px;
+    border-radius: 5px
+  }
+
+  button:focus-visible {
+    outline: 2px solid #c6ff48
+  }
+
+  h1,
+  strong {
+    color: #c6ff48
+  }
+
+  section {
+    background: #15151f;
+    padding: 12px;
+    margin: 8px 0
+  }
+
+  label {
+    display: inline-block;
+    margin: 8px
+  }
+
+  canvas {
+    width: 100%;
+    max-width: 700px;
+    background: #101019
+  }
+
+  small {
+    color: #b5b5c2
+  }
+</style>
+<h1>OFFBEAT / AUDIO LAB</h1>
+<p>Temporary Phase 5A test — captured instruments only.</p><button id="play">Play</button><button
+  id="stop">Stop</button><label><input id="mute" type="checkbox">Global mute</label>
+<div id="controls"></div>
+<p id="status" role="status"></p><strong id="step">Stopped</strong>
+<div id="tracks"></div><canvas id="spectrum" width="700" height="120" aria-label="Studio signal spectrum"></canvas>
+<script type="module" src="/src/audio/audioTest.ts"></script>
+
+</html>

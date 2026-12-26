@@ -1,0 +1,45 @@
+/* THE RELAY / District 01 — signal tuning and reconstruction */
+.relay-mission{display:grid;gap:9px;border-color:#396b62;min-width:0;background:linear-gradient(140deg,#132b2b,#141b25);color:#e6f7ed}
+.relay-card-heading{display:flex;justify-content:space-between;align-items:start;gap:5px;flex-wrap:wrap}
+.relay-card-heading small{color:#38e2c0;font:10px/1.35 monospace;letter-spacing:.7px}
+.relay-card-heading h2{color:#f0fbf6;margin:4px 0 0;font-size:18px;line-height:1.2}
+.relay-card-heading>span{font:700 10px/1.3 monospace;color:#38e2c0;border:1px solid #396b62;padding:4px 5px;border-radius:4px}
+.relay-mission>p{margin:0;font-size:12px;color:#c4dfd6;line-height:1.5}
+.relay-objectives{display:grid;gap:5px;font-size:12px;color:#b5c6c5}
+.relay-objectives .done{color:#c6ff48}
+.relay-tune-summary,.relay-reward{display:flex;justify-content:space-between;flex-wrap:wrap;gap:5px;font:11px/1.3 monospace;color:#38e2c0}
+.relay-reward{border-top:1px solid #396b62;padding-top:8px;color:#ffbd59}
+.relay-dialog{width:min(660px,calc(100% - 24px));max-width:none;max-height:91dvh;overflow:auto;padding:0;background:#131f27;color:#eef8f5;border:1px solid #49776e;border-radius:12px;box-shadow:0 24px 85px #000b}
+.relay-dialog::backdrop{background:#071015d9;backdrop-filter:blur(3px)}
+.relay-dialog-header{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;border-bottom:1px solid #36554f;padding:18px 20px;background:#182b30}
+.relay-dialog-header span{font:11px/1.3 monospace;letter-spacing:1px;color:#38e2c0}
+.relay-dialog-header h1{font-size:clamp(24px,4vw,34px);line-height:1.15;margin:6px 0 0}
+.relay-dialog-header h1 b{color:#38e2c0}
+.relay-dialog-body{padding:18px 20px;display:grid;gap:14px}
+.relay-dialog-body p{margin:0;color:#d1e0dd;font-size:13px;line-height:1.6}
+.relay-signal-band{display:grid;gap:12px;border:1px solid #38e2c0;padding:16px;border-radius:8px;background:#101d23}
+.relay-signal-band small{font:11px/1.4 monospace;color:#38e2c0}
+.relay-strength{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.relay-strength strong{font:700 34px/1 monospace;color:#c6ff48}
+.relay-strength span{color:#b9d3ca;font-size:13px}
+.relay-signal-band progress{width:100%;height:12px;accent-color:#38e2c0}
+.relay-signal-band input{width:100%;accent-color:#38e2c0}
+.relay-channel-display{display:flex;justify-content:space-between;gap:5px;font:12px/1.3 monospace;color:#d0e5df}
+.relay-action-row{display:flex;flex-wrap:wrap;gap:8px}
+.relay-primary,.relay-secondary{min-height:42px;padding:10px 12px;border:1px solid #4a7770;color:#dfefe9;background:#1e3439;font:700 12px/1.35 monospace;overflow-wrap:anywhere;cursor:pointer}
+.relay-primary{background:#38e2c0;color:#0d3029;border-color:#38e2c0}
+.relay-primary:hover:not(:disabled){background:#76f1d7}
+.relay-secondary:hover:not(:disabled){border-color:#c6ff48;color:#c6ff48}
+.relay-primary:disabled,.relay-secondary:disabled{opacity:.52;cursor:not-allowed}
+.relay-primary:focus-visible,.relay-secondary:focus-visible,.relay-signal-band input:focus-visible{outline:2px solid #c6ff48;outline-offset:2px}
+.relay-action-row>*{flex:1;min-width:135px}
+.relay-success{display:grid;gap:5px;background:#20342a;border:1px solid #709743;border-radius:7px;padding:12px;color:#e8f7d9;font-size:13px;line-height:1.5}
+.relay-success strong{font:700 14px/1.4 monospace;color:#c6ff48}
+.relay-dialog-body .relay-error{color:#ffd3a5;background:#38291e;border-left:3px solid #ffbd59;padding:10px}
+.relay-dialog-body .relay-knowledge{color:#acc3c1;font-size:12px}
+.relay-signal-options,.relay-sequence{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.relay-signal-options button,.relay-sequence>div{min-width:0;display:grid;gap:6px;text-align:left;align-content:start;padding:10px}
+.relay-signal-options button>span,.relay-signal-options small,.relay-sequence small{font:10px/1.35 monospace;color:#a7cbc0}
+.relay-signal-options button strong,.relay-sequence strong{font-size:12px;overflow-wrap:anywhere}
+.relay-sequence>div{border:1px solid #36554f;background:#102127;min-height:65px}
+@media(max-width:420px){.relay-dialog-header,.relay-dialog-body{padding:13px}.relay-signal-options button,.relay-sequence>div{padding:6px}.relay-signal-options button strong{font-size:11px}}

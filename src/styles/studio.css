@@ -1,0 +1,68 @@
+.fc{box-sizing:border-box;max-width:1200px;margin:auto;padding:clamp(12px,3vw,36px);color:#fff;background:#09090e;font:14px system-ui,sans-serif;min-height:100vh}.fc *{box-sizing:border-box}.fc h1{font-size:clamp(28px,5vw,56px);line-height:1;margin:10px 0;letter-spacing:-.045em}.fc h1 span,.fc a{color:#c6ff48}.fc h2{font-size:18px;margin:6px 0 14px}.fc small,.fc p,.fc footer{color:#b5b5c2}.fc small{letter-spacing:.08em;font-size:11px}.fc-header,.fc-heading{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.fc-panel{background:#101019;border:1px solid #30303d;border-radius:12px;padding:16px;margin:16px 0}.fc-controls,.fc-actions{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.fc-controls>.fc-range{flex:1;min-width:120px}.fc button{font:inherit;font-weight:700;color:#fff;background:#20212b;border:1px solid #40404e;border-radius:5px;min-height:40px;padding:8px 12px;cursor:pointer}.fc button:focus-visible,.fc a:focus-visible,.fc input:focus-visible{outline:2px solid #fff;outline-offset:2px}.fc button:disabled{opacity:.4;cursor:default}.fc button.fc-primary,.fc button[aria-pressed=true]{background:#c6ff48;color:#09090e;border-color:#c6ff48}.fc-range{display:grid;gap:6px;min-width:0}.fc-range span{display:flex;justify-content:space-between;gap:8px;color:#b5b5c2;font-size:12px}.fc input[type=range]{width:100%;accent-color:#c6ff48}.fc-scroll{overflow-x:auto;padding:4px}.fc-grid{min-width:850px;display:grid;gap:6px}.fc-row{display:grid;grid-template-columns:145px repeat(16,minmax(36px,1fr));gap:4px;align-items:center}.fc-row>small{text-align:center}.fc-name{display:grid;gap:3px;color:var(--track)}.fc-step{padding:4px!important;min-height:42px!important;color:#b5b5c2!important}.fc-step.beat{border-left:3px solid #777783}.fc button.fc-step.on{background:var(--track);border-color:var(--track);color:#09090e!important}.fc-current{outline:2px solid #fff;outline-offset:1px}.fc-mixer{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}.fc-mixer article{background:#15151f;border-top:3px solid;padding:12px;border-radius:5px;display:grid;gap:12px}.fc-mixer button{flex:1;padding:6px}.fc canvas{width:100%;height:120px;background:#09090e;border-radius:6px}.fc footer{font-size:12px;padding:12px 0}
+
+/* Phase 5D: composition library, pitch editing, and performance stations. */
+.fc .fc-field{display:grid;gap:7px;min-width:0}
+.fc .fc-field>span{font-size:12px;color:#b5b5c2}
+.fc .fc-field input,.fc .fc-field select{width:100%;min-width:0;max-width:100%;color:#fff;border:1px solid #40404e;border-radius:5px;background:#09090e;font:inherit;padding:10px 12px;min-height:40px}
+.fc .fc-field select:focus-visible{outline:2px solid #c6ff48;outline-offset:2px}
+.fc-melody{border-top:1px solid #30303d;margin-top:17px;padding-top:16px}
+.fc-melody-controls{display:flex;gap:12px;align-items:flex-end;flex-wrap:wrap;margin-bottom:10px}
+.fc-melody-controls>.fc-field{flex:1;min-width:130px}
+.fc-project-actions{margin-top:12px}
+.fc-project-list{display:grid;gap:8px;margin-top:12px}
+.fc-project{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:12px;border:1px solid #30303d;background:#15151f;border-radius:7px}
+.fc-project.selected{border-color:#c6ff48}
+.fc-project-info{display:grid;gap:5px;flex:1;min-width:0}
+.fc-project-info b{overflow-wrap:anywhere}
+.fc .fc-status{color:#c6ff48}
+.fc .fc-error{color:#ff9fc4}
+.fc-pads{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.fc button.fc-pad{display:flex;flex-direction:column;align-items:flex-start;justify-content:space-between;text-align:left;min-height:120px;padding:14px;background:#15151f;border:1px solid var(--pad);border-top:4px solid var(--pad);touch-action:manipulation}
+.fc .fc-pad-number{font:700 18px monospace;color:var(--pad)}
+.fc button.fc-pad.lit{background:var(--pad);color:#09090e}
+.fc button.fc-pad.lit small,.fc button.fc-pad.lit .fc-pad-number{color:#09090e}
+.fc button.fc-pad:disabled{opacity:.35;border-color:#777783}
+.fc-piano-scroll{overflow-x:auto;padding:4px;margin:16px 0}
+.fc-piano{position:relative;min-width:460px;height:230px}
+.fc-piano-whites{display:grid;gap:2px;grid-template-columns:repeat(8,minmax(0,1fr));height:100%}
+.fc button.fc-piano-key{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:6px;touch-action:manipulation;padding:6px 4px 13px;border-radius:0 0 6px 6px;color:#161620}
+.fc button.fc-piano-key.white{background:#e5e5ed;border:1px solid #9c9cab}
+.fc button.fc-piano-key.black{position:absolute;top:0;width:8%;height:60%;z-index:2;background:#161620;border:1px solid #555563;color:#fff}
+.fc button.fc-piano-key.white small{color:#434351}
+.fc button.fc-piano-key.black small{color:#b5b5c2}
+.fc button.fc-piano-key.lit{background:#c6ff48;color:#09090e}
+.fc button.fc-piano-key.lit small{color:#09090e}
+.crib-studio-dialog.fc-performance-dialog{width:min(880px,calc(100% - 24px))}
+@media(max-width:600px){
+ .fc-pads{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .fc button.fc-pad{min-height:100px}
+ .fc-project .fc-actions{width:100%}
+ .fc-project .fc-actions button{flex:1}
+ .fc-piano{height:185px}
+}
+
+.fc button.fc-step.editing{box-shadow:inset 0 0 0 2px #f0f0f8}
+
+/* Phase 5E: mission state and real output level. */
+.studio-mission-heading small{font:11px monospace;letter-spacing:.1em;color:#9875ff}
+.studio-mission-heading h2{margin:8px 0 14px}
+.studio-objectives{display:grid;gap:9px}
+.studio-objective{display:flex;align-items:flex-start;gap:8px;color:#b5b5c2;font-size:13px;line-height:1.45}
+.studio-objective>span:first-child{color:#9875ff;font-weight:bold;flex:none;width:15px}
+.studio-objective.done{color:#dfeac8}
+.studio-objective.done>span:first-child{color:#c6ff48}
+.studio-mission-counts{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;color:#c6ff48;font:12px monospace;margin-top:16px}
+.studio-mission progress{width:100%;height:10px;accent-color:#c6ff48;margin-top:8px}
+.studio-mission .studio-mission-hint{font-size:13px;line-height:1.5}
+.studio-reward{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:16px;color:#c6ff48;font:11px monospace}
+.studio-reward strong{flex:1 0 100%;color:#b5b5c2}
+.studio-reward.complete strong{color:#c6ff48}
+.studio-reward>span{background:#c6ff4810;border:1px solid #c6ff4830;padding:7px}
+.fc-output-meter{--fc-energy:0;display:flex;align-items:center;gap:16px;padding:12px;border-radius:8px;border:1px solid #c6ff4833;background:#12141c;box-shadow:0 0 22px rgba(198,255,72,calc(var(--fc-energy)*.26));color:#b5b5c2;font:11px monospace;letter-spacing:.08em}
+.fc-output-meter>span{white-space:nowrap}
+.fc-output-meter meter{width:100%;height:12px;accent-color:#c6ff48}
+.fc-output-meter meter::-webkit-meter-bar{background:#252530;border:0;border-radius:3px}
+.fc-output-meter meter::-webkit-meter-optimum-value{background:#c6ff48}
+.fc-output-meter meter::-moz-meter-bar{background:#c6ff48}
+/* Leave a visible perimeter of the reactive room on larger screens. */
+.world-page .crib-studio-dialog::backdrop{background:#050509a3}

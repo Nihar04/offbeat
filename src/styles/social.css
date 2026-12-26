@@ -1,0 +1,82 @@
+/* OFFBEAT social universe — all selectors scoped to the independent page. */
+.social-page{min-height:100vh;background:radial-gradient(ellipse at 18% 0%,#20283c 0%,transparent 48%),#0b1018;color:#e9edf3;font-family:inherit;box-sizing:border-box}
+.social-page *{box-sizing:border-box}
+.social-nav{max-width:1380px;padding:22px clamp(18px,5vw,72px);margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:14px;border-bottom:1px solid #263443}
+.social-brand{display:flex;gap:8px;align-items:center;color:#f4f7f9;text-decoration:none;font-weight:800;font-size:23px;letter-spacing:-1px}
+.social-brand svg,.social-brand span,.social-heading h1 span{color:#c6ff48}
+.social-nav-actions,.social-actions{display:flex;align-items:center;flex-wrap:wrap;gap:8px}
+.social-shell{max-width:1300px;margin:auto;padding:44px clamp(18px,5vw,66px) 64px;display:grid;gap:22px}
+.social-heading{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.social-heading h1{font-weight:750;letter-spacing:-2.5px;line-height:1.04;font-size:clamp(36px,5.9vw,66px);margin:10px 0 12px}
+.social-heading p,.social-panel p{margin:0;color:#aebbc9;font-size:14px;line-height:1.6;overflow-wrap:anywhere}
+.social-kicker{font:11px/1.4 monospace;letter-spacing:1px;color:#9ae6d8}
+.social-account-box{max-width:290px;min-width:210px;border:1px solid #334351;background:#131d28;padding:14px 16px;display:grid;gap:5px}
+.social-account-box strong{font-size:14px;overflow-wrap:anywhere;color:#edf4f5}
+.social-account-box small,.social-subtle{font-size:12px;color:#a9bbc9;line-height:1.55}
+.social-tabs{display:flex;border-bottom:1px solid #354353;gap:4px;flex-wrap:wrap}
+.social-tabs button{border:0;border-bottom:2px solid transparent;padding:13px 16px;color:#aebbc9;background:transparent;font-family:inherit;font-weight:650;font-size:14px;cursor:pointer}
+.social-tabs button.active{color:#c6ff48;border-bottom-color:#c6ff48}
+.social-tabs button:disabled,.social-button:disabled{opacity:.42;cursor:not-allowed}
+.social-button{border:1px solid #47586b;background:#182532;color:#e4ecf4;padding:10px 13px;min-height:42px;display:inline-flex;align-items:center;justify-content:center;gap:7px;cursor:pointer;text-decoration:none;font:650 12px/1.4 monospace;text-align:center;overflow-wrap:anywhere}
+.social-button:not(:disabled):hover{border-color:#c6ff48;color:#c6ff48}
+.social-button.social-primary{background:#c6ff48;color:#19230b;border-color:#c6ff48}
+.social-button.social-primary:not(:disabled):hover{background:#dbff92;color:#19230b}
+.social-following{background:#193f35;border-color:#55b7a1;color:#b8f5da}
+.social-danger{color:#ffc3bd;border-color:#8b5154}
+.social-button:focus-visible,.social-tabs button:focus-visible,.social-page input:focus-visible,.social-page select:focus-visible{outline:2px solid #c6ff48;outline-offset:2px}
+.social-search{display:flex;gap:8px;flex-wrap:wrap;align-items:stretch}
+.social-search-input{min-width:170px;display:flex;flex:1;align-items:center;gap:12px;border:1px solid #3a4c60;background:#101c28;padding:0 12px;color:#96acbe}
+.social-search-input input{min-width:0;width:100%;border:0;background:transparent;color:#eaf0f7;min-height:42px;font-size:14px;outline:none}
+.social-search select,.social-fields input,.social-fields select,.artist-share input{color:#edf2f6;background:#0d1823;border:1px solid #405365;min-height:42px;padding:10px 12px;font-family:inherit;font-size:14px;line-height:1.4;min-width:0}
+.social-search select{min-width:140px}
+.artist-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:14px;align-items:stretch}
+.artist-card,.social-panel{background:linear-gradient(145deg,#17212d,#121b26);border:1px solid #354457;padding:20px;min-width:0;display:grid;gap:14px;align-content:start}
+.artist-card{display:flex;flex-direction:column;min-height:210px}
+.artist-card>.social-actions{margin-top:auto;align-self:flex-start}
+.artist-card .artist-bio,.artist-bio{font-size:14px;line-height:1.55;color:#d1dbe3;overflow-wrap:anywhere;margin:0}
+.artist-identity{display:flex;align-items:center;gap:14px;min-width:0}
+.artist-avatar{width:62px;height:62px;flex-shrink:0;display:grid;place-items:center;font:bold 24px/1 monospace;color:#e4ffb7;background:linear-gradient(135deg,#324a37,#18251e);border:1px solid #73935b;letter-spacing:-1px;overflow:hidden}
+.artist-avatar-melody{background:linear-gradient(135deg,#504070,#211d38);border-color:#967aca;color:#eddbff}
+.artist-avatar-texture{background:linear-gradient(135deg,#244b60,#172c40);border-color:#4e9fbf;color:#c5f1ff}
+.artist-avatar-hybrid{background:linear-gradient(135deg,#53452f,#2d223b);border-color:#b99268;color:#ffe1ac}
+.artist-avatar-rhythm{background:linear-gradient(135deg,#404f25,#232c17);border-color:#9aca68}
+.artist-name{display:grid;gap:3px;min-width:0;overflow-wrap:anywhere}
+.artist-style{font:11px/1.3 monospace;color:#a2dcce;text-transform:uppercase}
+.artist-name h3{font-size:20px;line-height:1.2;margin:0;color:#eef3f7}
+.artist-name h1{font-size:clamp(30px,5vw,54px);font-weight:750;line-height:1.12;letter-spacing:-1px;margin:0;color:#f1f4f7}
+.artist-handle{font:12px/1.4 monospace;color:#a7b7c8}
+.artist-identity-large .artist-avatar{width:94px;height:94px;font-size:34px}
+.artist-dna{display:grid;gap:8px;padding:12px;background:#101a25;border:1px solid #3a4658}
+.artist-dna>div:first-child{display:grid;gap:4px}
+.artist-dna small,.social-management small{font:10px/1.5 monospace;color:#a4b7c8}
+.artist-dna strong{color:#dcd8fa;font-size:14px}
+.artist-spectrum{height:8px;display:flex;border-radius:10px;overflow:hidden;background:#25313d}
+.artist-spectrum>span{height:100%;flex-shrink:0}
+.artist-spectrum-legend{display:flex;justify-content:space-between;gap:6px;flex-wrap:wrap;font:10px/1.3 monospace;color:#b6c4d0}
+.social-own{color:#adc1d1;font:10px monospace}
+.social-panel h2{font-size:22px;line-height:1.2;margin:0;color:#f3f6f8}
+.social-panel h3{font-size:15px;color:#e4edf4;margin:0}
+.social-pagination{display:flex;justify-content:center;align-items:center;gap:14px;color:#a7b7c8;font:12px monospace}
+.social-edit-layout{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:16px;align-items:start}
+.social-panel-title{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.social-state{font:11px monospace;border:1px solid #5e6e83;color:#b8c6d8;padding:6px}
+.social-state.published{border-color:#81b255;color:#c6ff48}
+.social-fields{display:grid;gap:9px}
+.social-fields label,.artist-share label{font-size:12px;font-weight:650;color:#d3e0ea;display:flex;justify-content:space-between}
+.social-fields small{font-size:11px;color:#aab8c8}
+.social-dna-choice{display:grid;gap:9px;border-top:1px solid #354457;margin:8px 0;padding-top:15px}
+.social-management{border-top:1px solid #354457;padding-top:15px;display:grid;gap:8px}
+.artist-preview{background:radial-gradient(ellipse at 80% 0%,#24324c,#14202d 60%)}
+.artist-detail{max-width:720px;width:100%;margin:0 auto;padding:clamp(18px,4vw,34px);gap:20px}
+.artist-detail .artist-bio{font-size:16px}
+.artist-share{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px}
+.artist-share label{grid-column:1/-1}
+.social-detail-heading{align-items:center}
+.social-error,.social-success{padding:12px 15px;margin:0;border-left:3px solid #ffbd59;background:#342924;color:#ffdfb1;font-size:13px;line-height:1.5;overflow-wrap:anywhere}
+.social-success{background:#21352b;border-color:#8fd18a;color:#def8cd}
+.social-loading{color:#b8c8d8;font-size:14px;padding:15px}
+.social-footer{border-top:1px solid #2d3948;padding:23px clamp(18px,5vw,64px);color:#94a5b7;font:11px/1.5 monospace;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+.social-entry-link{display:flex;align-items:center;justify-content:center;gap:8px;text-align:center;text-decoration:none}
+@media(max-width:740px){.social-edit-layout{grid-template-columns:1fr}.social-nav{padding:14px 16px}.social-nav-actions{justify-content:flex-end}.social-heading h1{letter-spacing:-1.5px}.social-shell{padding:26px 16px 50px}.social-button{font-size:11px}.social-panel,.artist-card{padding:15px}.social-nav{flex-wrap:wrap}.social-heading{align-items:start}.social-account-box{max-width:none;width:100%}.social-tabs button{flex:1;padding:12px 7px}.social-search select{flex:1}.artist-share{grid-template-columns:1fr}.artist-share label{grid-column:auto}}
+
+.social-follow-note{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}.social-follow-note p{margin:0}

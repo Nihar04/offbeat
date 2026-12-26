@@ -1,0 +1,48 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# OFFBEAT private configuration and player exports
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+OFFBEAT-checkpoint*.json
+offbeat-checkpoint*.json
+# Local test/build or source-transfer output directories
+coverage/
+*.tsbuildinfo
+OFFBEAT-phase*.zip
+
+# Credentials and private exports
+*.crt
+*.p8
+*.keystore
+.vercel/
+supabase/.temp/
+supabase/.branches/
+*.zip
