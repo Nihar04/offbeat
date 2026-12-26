@@ -3,7 +3,7 @@
 # OFFBEAT
 
 **An open-world music RPG where the city is your instrument.**
-
+[**Play OFFBEAT — Live Demo**](https://offbeat-psi.vercel.app/)
 Explore a neon city, discover its hidden sounds, build a personal sound library and turn your discoveries into playable music. Your journey moves from exploration to creation to performance — with a Sonic Passport that reflects the way you play.
 
 ![Release](https://img.shields.io/badge/release-1.0.0--beta.1-c6ff48?labelColor=171721)
@@ -14,14 +14,14 @@ Explore a neon city, discover its hidden sounds, build a personal sound library 
 
 ## Find your frequency
 
-| Space | Experience |
-| --- | --- |
-| **Genesis** | Explore the city, meet citizens, hunt frequency fragments and unlock sounds. |
-| **SoundVault** | Collect, audition and shape discovered sounds. |
-| **The Crib** | Arrange loops in the studio, control the mix and save compositions. |
-| **The Club** | Prepare and perform a set, earn performance feedback and advance the night mission. |
-| **The Relay** | Explore the relay space and complete its signal mission. |
-| **Creative Challenge Lab** | Test existing arrangements against creative constraints and rotating daily briefs. |
+| Space                        | Experience                                                                           |
+| ---------------------------- | ------------------------------------------------------------------------------------ |
+| **Genesis**                  | Explore the city, meet citizens, hunt frequency fragments and unlock sounds.         |
+| **SoundVault**               | Collect, audition and shape discovered sounds.                                       |
+| **The Crib**                 | Arrange loops in the studio, control the mix and save compositions.                  |
+| **The Club**                 | Prepare and perform a set, earn performance feedback and advance the night mission.  |
+| **The Relay**                | Explore the relay space and complete its signal mission.                             |
+| **Creative Challenge Lab**   | Test existing arrangements against creative constraints and rotating daily briefs.   |
 | **Journey & Sonic Passport** | Follow objectives, see your musical identity and export a shareable passport or WAV. |
 
 Guest play saves in the browser. A separate, optional Supabase integration supports email sign-in, explicit cloud checkpoints, artist profiles, follows, public releases, favorites, mutes and reports. The initial hosted beta is intended to use guest mode; enabling online services requires the additional checks in [the Supabase guide](docs/SUPABASE.md).
@@ -51,14 +51,14 @@ The automated tests cover preference normalization and storage, motion subscript
 
 ## Under the hood
 
-| Layer | Technology |
-| --- | --- |
-| Interface | React, TypeScript, Lucide |
-| World | Phaser 3 |
-| Sound | Web Audio, Tone.js, procedural voices, sequencer and offline WAV rendering |
-| State | Zustand, browser local storage |
-| Optional online | Supabase Auth and Postgres, row-level security and scoped RPCs |
-| Build | Vite, npm, GitHub Actions |
+| Layer           | Technology                                                                 |
+| --------------- | -------------------------------------------------------------------------- |
+| Interface       | React, TypeScript, Lucide                                                  |
+| World           | Phaser 3                                                                   |
+| Sound           | Web Audio, Tone.js, procedural voices, sequencer and offline WAV rendering |
+| State           | Zustand, browser local storage                                             |
+| Optional online | Supabase Auth and Postgres, row-level security and scoped RPCs             |
+| Build           | Vite, npm, GitHub Actions                                                  |
 
 ```text
 src/
